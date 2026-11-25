@@ -78,3 +78,26 @@ Output: {3: ['eat', 'and'], 5: ['sleep', 'clean'], 4: ['code'], 6: ['repeat']}
 #     ans[l] = temp
 # print(ans)
 
+
+# nums1 = [2,0,1,3]
+# nums2 = [0,1,2,3]
+
+# pos1 = [0] * len(nums1)
+# pos2 = [0] * len(nums2)
+
+# for index , value in enumerate(nums1):
+#     pos1[value] = index
+
+# for index , value in enumerate(nums2):
+#     pos2[value] = index
+
+# count = 0
+
+# n = len(nums1)
+
+# for i in range(n):
+#     for j in range(i+1 , n):
+#         for k in range(j+1 , n):
+#             if pos2[nums1[i]] < pos2[nums1[j]] < pos2[nums1[k]]:
+#                 count += 1
+# print(count)
