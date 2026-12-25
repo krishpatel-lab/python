@@ -1,7 +1,7 @@
-#strings 
-#strings has indexing it start from 0 and goes till the length of your word
-#string also have negative indexing starting from the opposite
-#side and its index are negative starting from -1
+'''strings 
+strings has indexing it start from 0 and goes till the length of your word
+string also have negative indexing starting from the opposite
+side and its index are negative starting from -1'''
 
 # name = "SHERYIANS"
 # print (name[4],name[-6])
